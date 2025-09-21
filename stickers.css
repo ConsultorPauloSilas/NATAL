@@ -1,0 +1,226 @@
+
+/* ==== Sticker CONQUISTACESTAS — topo ESQUERDO, fixo, levemente transparente ==== */
+.sticker--brand{
+  width: clamp(100px, 12.5vw, 180px);
+  height: auto;
+  display: block;
+  opacity: 0.95;
+  filter: drop-shadow(0 6px 16px rgba(0,0,0,.35));
+}
+
+/* Remove qualquer efeito/shine herdado */
+.sticker--brand::after{ display:none !important; }
+
+.sticker-wrap{
+  position: fixed !important;
+  top: 16px !important;
+  left: 16px !important;
+  right: auto !important;
+  bottom: auto !important;
+  display: inline-block !important;
+  width: auto !important;
+  z-index: 2147483646 !important;
+  pointer-events: none !important;
+  transform-origin: 50% 100% !important;
+  animation: brand-float 5.2s ease-in-out infinite !important;
+  isolation: isolate;
+
+  position: fixed !important;
+  top: 16px !important;
+  left: 16px !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform-origin: 50% 100% !important;
+  animation: brand-float 6s ease-in-out infinite !important;
+  isolation: isolate;
+
+  position: fixed !important;
+  top: 16px !important;
+  left: 16px !important;
+  right: auto !important;
+  bottom: auto !important;
+  display: inline-block !important;
+  width: auto !important;
+  pointer-events: none !important;
+  transform-origin: 50% 100% !important;
+  animation: brand-float 6s ease-in-out infinite !important;
+  isolation: isolate;
+}
+
+Xpx) !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  border-radius: 50% !important;
+  animation: glow-pulse 3.6s ease-in-out infinite;
+}
+
+.sticker-stars{
+  position: absolute !important;
+  inset: -24% !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+.sticker-stars span{
+  position: absolute !important;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 10px #fff, 0 0 18px rgba(255,255,200,.9);
+  animation: twinkle 2.4s ease-in-out infinite;
+  opacity: .95;
+}
+.sticker-stars span.star--sm{ width: 3px; height: 3px; box-shadow: 0 0 7px #fff, 0 0 14px rgba(255,255,200,.85); }
+.sticker-stars span.star--lg{ width: 7px; height: 7px; box-shadow: 0 0 12px #fff, 0 0 22px rgba(255,255,200,1); }
+
+.sticker-wrap > .sticker--brand{
+  position: relative !important;
+  z-index: 2 !important;
+  pointer-events: none;
+}
+
+
+/* Conquista sticker dedicated aura and stars */
+.brand-aura{
+  position: absolute !important;
+  inset: -22% !important;            /* círculo maior que o logo */
+  border-radius: 50% !important;
+  background: radial-gradient(circle at 50% 50%,
+              rgba(255,235,140,0.95) 0%,
+              rgba(255,215,90,0.65) 46%,
+              rgba(255,215,90,0.00) 78%);
+  filter: blur(18px);
+  z-index: 0 !important;
+  pointer-events: none !important;
+  overflow: hidden;                  /* confina as estrelas no círculo */
+  animation: aura-pulse 3.6s ease-in-out infinite;
+}
+
+/* stars confined INSIDE the circle */
+.brand-stars{
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+}
+.brand-stars span{
+  position: absolute !important;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 10px #fff, 0 0 18px rgba(255,255,200,.9);
+  animation: twinkle-brand 2.6s ease-in-out infinite;
+  opacity: .95;
+}
+.brand-stars span.star--sm{ width: 3px; height: 3px; box-shadow: 0 0 7px #fff, 0 0 14px rgba(255,255,200,.85); }
+.brand-stars span.star--lg{ width: 7px; height: 7px; box-shadow: 0 0 12px #fff, 0 0 22px rgba(255,255,200,1); }
+
+/* tasteful placements (within the circle) */
+.brand-stars span:nth-child(1){ top: 18%; left: 24%; animation-delay: .0s; }
+.brand-stars span:nth-child(2){ top: 30%; left: 62%; animation-delay: .2s; }
+.brand-stars span:nth-child(3){ top: 12%; left: 45%; animation-delay: .4s; }
+.brand-stars span:nth-child(4){ top: 56%; left: 28%; animation-delay: .6s; }
+.brand-stars span:nth-child(5){ top: 68%; left: 54%; animation-delay: .8s; }
+.brand-stars span:nth-child(6){ top: 44%; left: 16%; animation-delay: 1.0s; }
+.brand-stars span:nth-child(7){ top: 74%; left: 38%; animation-delay: 1.2s; }
+.brand-stars span:nth-child(8){ top: 26%; left: 74%; animation-delay: 1.4s; }
+.brand-stars span:nth-child(9){ top: 20%; left: 32%; animation-delay: 1.6s; }
+.brand-stars span:nth-child(10){ top: 50%; left: 66%; animation-delay: 1.8s; }
+.brand-stars span:nth-child(11){ top: 70%; left: 22%; animation-delay: 2.0s; }
+.brand-stars span:nth-child(12){ top: 34%; left: 50%; animation-delay: 2.2s; }
+
+/* keep the logo above */
+.sticker-wrap > .sticker--brand{
+  position: relative !important;
+  z-index: 2 !important;
+  pointer-events: none;
+}
+
+/* motions */
+@keyframes aura-pulse{
+  0%,100% { opacity: 0.9; transform: scale(1); }
+  50%     { opacity: 1;   transform: scale(1.08); }
+}
+@keyframes twinkle-brand{
+  0%, 100% { opacity: .35; transform: scale(.85); }
+  50%      { opacity: 1;    transform: scale(1);   }
+}
+@keyframes brand-float{
+  0%   { transform: translateX(0) translateY(0) rotate(0deg); }
+  25%  { transform: translateX(-3px) translateY(-4px) rotate(-0.7deg); }
+  50%  { transform: translateX(0) translateY(-7px) rotate(0deg); }
+  75%  { transform: translateX(3px)  translateY(-4px) rotate(0.7deg); }
+  100% { transform: translateX(0) translateY(0) rotate(0deg); }
+}
+
+
+
+/* === MOBILE-ONLY OVERRIDES (≤ 600px) === */
+@media (max-width: 600px){
+  /* Centraliza o adesivo "Conquista" no topo, sem alterar desktop */
+  .sticker-wrap{
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    top: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    z-index: 9999;
+  }
+  .sticker--brand{
+    width: clamp(120px, 48vw, 220px);
+    opacity: 1;
+  }
+  /* Reserva espaço abaixo do adesivo no carregamento para não sobrepor links.
+     Este padding é removido assim que o usuário rolar a página (feito via JS). */
+  body.mobile-sticker-padding{
+    padding-top: var(--sticker-top-gap, 0px) !important;
+  }
+
+  /* O adesivo NÃO deve permanecer visível após rolar. 
+     Usamos a classe .hide-on-scroll aplicada via JS. */
+  
+
+  /* Garante que o adesivo não bloqueie cliques nos links subjacentes */
+  .sticker-wrap, .sticker--brand{ pointer-events: none !important; }
+}
+
+
+/* === MOBILE-ONLY OVERRIDES (≤ 600px): adesivo fixo sempre visível e espaço reservado no topo === */
+@media (max-width: 600px){
+  .sticker-wrap{
+    position: relative !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    height: auto !important;
+    z-index: auto !important;
+    pointer-events: none !important;
+  
+  .brand-aura{ filter: blur(8px) !important; inset: -10% !important; }
+  .sticker--brand{ display:block !important; margin: 0 auto !important; }
+}
+
+  .sticker--brand{
+    width: clamp(120px, 48vw, 220px);
+    height: auto;
+    opacity: 1;
+    pointer-events: none !important;
+    user-select: none !important;
+  }
+  /* Reserva espaço permanente para não sobrepor conteúdo */
+  body.mobile-sticker-padding{
+    padding-top: var(--sticker-top-gap, 72px) !important;
+  }
+}
+
+
+/* Final mobile override: no top padding before the sticker */
+@media (max-width: 600px){
+  body.mobile-sticker-padding{ padding-top: 0 !important; }
+}
